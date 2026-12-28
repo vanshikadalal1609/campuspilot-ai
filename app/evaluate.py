@@ -6,9 +6,12 @@ import time
 from pathlib import Path
 import pandas as pd
 import psutil
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rag_core import LocalRAG
+
 ROOT = Path(__file__).resolve().parents[1]
+
 
 def score_answer(row, result):
     answer = result["answer"].lower()
@@ -18,6 +21,7 @@ def score_answer(row, result):
     keys = [x.strip().lower() for x in row.scoring_keywords_semicolon_separated.split(";") if x.strip()]
     matched = sum(key in answer for key in keys)
     return int(matched >= max(1, (len(keys) + 1) // 2)), 0
+
 
 def main():
     parser = argparse.ArgumentParser()
@@ -51,6 +55,7 @@ def main():
                "unanswerable_unsupported_rate": float(df.loc[df.difficulty == "unanswerable", "unsupported_for_unanswerable"].mean())}
     (output_dir / f"{args.run_name}_metrics.json").write_text(json.dumps(metrics, indent=2))
     print(json.dumps(metrics, indent=2))
+
 
 if __name__ == "__main__":
     main()

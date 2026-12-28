@@ -1,6 +1,7 @@
 import streamlit as st
 import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rag_core import LocalRAG
 
@@ -22,9 +23,11 @@ except Exception as exc:
 
 if "history" not in st.session_state:
     st.session_state.history = []
+
 question = st.chat_input("Ask about curriculum, courses, credits, outcomes or regulations…")
 if question:
     st.session_state.history.append((question, engine.answer(question)))
+
 for prompt, result in st.session_state.history:
     with st.chat_message("user"):
         st.write(prompt)
