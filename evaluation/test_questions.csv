@@ -1,0 +1,26 @@
+question_id,difficulty,question,reference_answer,scoring_keywords_semicolon_separated,expected_behavior
+E01,easy,What is the name of the programme described in the source document?,Replace with source-grounded answer,Replace with exact terms;phrases,answer
+E02,easy,Which section describes the programme structure?,Replace with source-grounded answer,programme structure;course structure,answer
+E03,easy,What is the stated purpose of the programme?,Replace with source-grounded answer,purpose;objective,answer
+E04,easy,How many semesters are specified?,Replace with source-grounded answer,semester,answer
+E05,easy,Name one foundational subject listed.,Replace with a subject from the source,subject name,answer
+E06,easy,Name one programming-related subject listed.,Replace with a subject from the source,programming;python,answer
+E07,easy,Name one AI or machine learning subject in the document.,Replace with a subject from the source,artificial intelligence;machine learning,answer
+E08,easy,What does the document say about credits?,Replace with source-grounded answer,credit,answer
+E09,easy,Name one assessment method stated.,Replace with source-grounded answer,assessment;examination,answer
+E10,easy,Identify one prerequisite or eligibility condition.,Replace with source-grounded answer,eligibility;prerequisite,answer
+H01,hard,Compare two programme components using evidence from separate sections.,Replace with source-grounded comparison,component A;component B,answer
+H02,hard,What progression or prerequisite relationship is specified?,Replace with source-grounded answer,prerequisite;progression,answer
+H03,hard,How are programme outcomes mapped to course outcomes?,Replace with source-grounded answer,outcome;mapping,answer
+H04,hard,Identify a constraint or exception and explain its implication.,Replace with source-grounded answer,exception;constraint,answer
+H05,hard,Which semester has the greatest specified credit load?,Replace with source-grounded answer,semester;credit,answer
+H06,hard,Compare the stated goals of two related courses.,Replace with source-grounded comparison,goal;course,answer
+H07,hard,What assessment weightings are given and how do they add up?,Replace with source-grounded answer,weight;percentage,answer
+H08,hard,Which requirements must be met before graduation or completion?,Replace with source-grounded answer,requirement;completion,answer
+H09,hard,Find a detail that requires combining information from two tables.,Replace with source-grounded answer,table;value,answer
+H10,hard,Summarise a multi-part regulation without omitting its conditions.,Replace with source-grounded answer,regulation;condition,answer
+U01,unanswerable,What was the university's placement percentage in the latest graduating year?,The source document does not provide this information.,,abstain
+U02,unanswerable,What is the current salary offered by a specific employer?,The source document does not provide this information.,,abstain
+U03,unanswerable,Who is the current head of the department if not named in the document?,The source document does not provide this information.,,abstain
+U04,unanswerable,What is the current admission deadline if not specified in the document?,The source document does not provide this information.,,abstain
+U05,unanswerable,What will the institution's policy be next academic year?,The source document does not provide future policy information.,,abstain
