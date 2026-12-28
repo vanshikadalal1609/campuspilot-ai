@@ -1,0 +1,7 @@
+streamlit>=1.32
+pypdf>=4.0
+scikit-learn>=1.4
+pandas>=2.0
+psutil>=5.9
+llama-cpp-python>=0.2.70
+openpyxl>=3.1
