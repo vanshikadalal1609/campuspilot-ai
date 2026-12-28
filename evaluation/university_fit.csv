@@ -1,0 +1,26 @@
+rank,university,location,ai_cs_depth_1to5,research_innovation_1to5,industry_ecosystem_1to5,digital_campus_scale_1to5,evidence_transparency_1to5,rationale,official_source_start,weighted_score_100
+1,BITS Pilani,Rajasthan / multi-campus,5,5,5,5,5,Strong engineering and computing reputation; mature industry interface and research culture.,https://www.bits-pilani.ac.in/,100.0
+2,Manipal Academy of Higher Education,Karnataka / multi-campus,5,5,5,4,5,Broad technology ecosystem and multidisciplinary research activity.,https://www.manipal.edu/,97.0
+3,Vellore Institute of Technology,Tamil Nadu / multi-campus,5,5,5,4,5,Large engineering ecosystem and visible industry engagement.,https://vit.ac.in/,97.0
+4,Amrita Vishwa Vidyapeetham,Tamil Nadu / multi-campus,5,5,4,4,5,Research-oriented university with interdisciplinary technology programmes.,https://www.amrita.edu/,93.0
+5,SRM Institute of Science and Technology,Tamil Nadu / multi-campus,5,4,5,4,5,Large engineering and computing programmes with industry-facing initiatives.,https://www.srmist.edu.in/,92.0
+6,Thapar Institute of Engineering and Technology,Punjab,5,5,4,3,5,Technical depth and research orientation.,https://www.thapar.edu/,89.0
+7,Shiv Nadar University,Uttar Pradesh,5,5,3,3,5,Research-intensive multidisciplinary environment.,https://snu.edu.in/,86.0
+8,Chandigarh University,Punjab,4,4,5,5,4,Large student base and active industry outreach.,https://www.cuchd.in/,87.0
+9,UPES,Uttarakhand,4,4,4,4,4,Applied technology programmes and industry-linked education.,https://www.upes.ac.in/,80.0
+10,Symbiosis International University,Maharashtra / multi-campus,4,4,4,4,5,Multi-disciplinary campuses with technology programmes.,https://www.siu.edu.in/,83.0
+11,Amity University Uttar Pradesh,Uttar Pradesh / multi-campus,4,4,4,5,4,Large multi-campus footprint and broad technology portfolio.,https://www.amity.edu/,84.0
+12,KIIT,Kalinga Odisha,4,4,4,4,4,Established engineering and research environment.,https://kiit.ac.in/,80.0
+13,Graphic Era University,Uttarakhand,4,3,4,3,4,Computing programmes and regional industry presence.,https://geu.ac.in/,72.0
+14,Alliance University,Karnataka,4,3,4,3,4,Growing technology and management programmes.,https://www.alliance.edu.in/,72.0
+15,Lovely Professional University,Punjab,4,3,4,5,4,Large campus scale and broad computing programmes.,https://www.lpu.in/,78.0
+16,KL Deemed to be University,Andhra Pradesh,4,3,4,4,4,Engineering programmes and industry interaction.,https://www.kluniversity.in/,75.0
+17,Chitkara University,Punjab / Himachal Pradesh,4,3,4,3,4,Applied computing education and partnerships.,https://www.chitkara.edu.in/,72.0
+18,Presidency University,Karnataka,4,3,3,3,4,Computing and engineering programme base.,https://presidencyuniversity.in/,68.0
+19,Parul University,Gujarat,3,3,4,4,4,Large multi-disciplinary campus with engineering courses.,https://paruluniversity.ac.in/,70.0
+20,Karunya Institute of Technology and Sciences,Tamil Nadu,4,4,3,3,4,Technical and research-focused education.,https://karunya.edu/,73.0
+21,Dr. D. Y. Patil Vidyapeeth,Maharashtra,3,3,3,4,4,Multidisciplinary health and technology ecosystem.,https://dpu.edu.in/,66.0
+22,MIT World Peace University,Maharashtra,4,3,4,3,4,Engineering and interdisciplinary technology programmes.,https://mitwpu.edu.in/,72.0
+23,Centurion University,Odisha,3,3,3,4,4,Applied education and community-oriented technology programmes.,https://cutm.ac.in/,65.0
+24,Dayananda Sagar University,Karnataka,4,3,3,3,4,Computing and engineering offerings.,https://dsu.edu.in/,68.0
+25,NIIT University,Rajasthan,4,3,4,2,4,Technology-focused institutional model.,https://niituniversity.in/,69.0
